@@ -3,14 +3,14 @@ A template for creating the <a href="https://github.com/xonsh/xonsh">xonsh</a> e
 </p>
 
 <p align="center">
-If you like the template click ⭐ on the repo.
+If you like the template, click ⭐ on the repo.
 </p>
 
 [![asciicast](https://asciinema.org/a/499605.svg)](https://asciinema.org/a/499605)
 
 ## Why use this template?
 
-This template includes good pack of prebuilt files:
+This template includes a good pack of prebuilt files:
 
 * `README` with the info and xontrib promotion instructions
 * `pyproject.toml` file to make and install PyPi package easily — pick a build backend when prompted by `copier`:
@@ -47,7 +47,7 @@ Install [copier](https://copier.readthedocs.io/en/stable/):
 * From [uv](https://docs.astral.sh/uv/):
 
   ```xsh
-  # Start creating a xontrib using one liner:
+  # Start creating a xontrib using a one-liner:
   uvx --with copier-templates-extensions copier copy --trust gh:xonsh/xontrib-template .
   # or just install:
   uv tool install --with copier-templates-extensions copier
@@ -86,12 +86,17 @@ Older projects can use the following tools to upgrade their setup to use pyproje
 
 ### How to fix [pre-commit-hooks](https://github.com/pre-commit/pre-commit-hooks)
 
-If you're using `.pre-commit-config.yaml` and have an error during testing you need fix the code i.e.:
+If you're using `.pre-commit-config.yaml` and have an error during testing, you need to fix the code, i.e.:
 
 ```xsh
 xpip install pre-commit-hooks
+pre-commit install  # in your xontrib project dir
 pre-commit run --all-files black  # or isort, etc
 ```
+
+Keep in mind that `pre-commit-hooks` and `pre-commit` are two distinct PyPI packages. `pre-commit` must be on your PATH before you try to run the commands above. If you don't have it yet, install it with `pipx install pre-commit` or `uv tool install pre-commit` or your system package manager.
+ 
+
 
 ## Links
 
