@@ -95,7 +95,7 @@ pre-commit run --all-files black  # or isort, etc
 ```
 
 Keep in mind that `pre-commit-hooks` and `pre-commit` are two distinct PyPI packages. `pre-commit` must be on your PATH before you try to run the commands above. If you don't have it yet, install it with `pipx install pre-commit` or `uv tool install pre-commit` or your system package manager.
- 
+
 
 
 ## Links
